@@ -1,3 +1,18 @@
+/* Website refresh: shared layout and accessibility improvements. */
+header .logo h1 { color: #fff; }
+.feature-section, .coming-soon-section { padding: 3rem 0; }
+.feature-section h2, .coming-soon-section h2 { margin-top: 0; }
+.feature-section ul, .feature-section ol, .coming-soon-section ul { padding-left: 1.5rem; margin-bottom: 1.25rem; }
+.feature-section li, .coming-soon-section li { margin-bottom: .65rem; }
+#latest-demo { background: #eeecfa; }
+.hero .cta-button { margin-bottom: 1.5rem; }
+a:focus-visible { outline: 3px solid #483d8b; outline-offset: 4px; }
+header a:focus-visible, footer a:focus-visible { outline-color: #fff; }
+@media (max-width: 768px) {
+    .mms-features { grid-template-columns: minmax(0, 1fr); }
+    nav { align-items: center; text-align: center; }
+    .cta-button { max-width: 100%; overflow-wrap: anywhere; }
+}
 /* Base Styles */
 :root {
     --primary-color: #6a5acd; /* Slate Blue */
