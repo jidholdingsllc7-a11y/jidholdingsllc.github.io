@@ -1,0 +1,53 @@
+/* Homepage refresh: additive styles; shared styles.css remains unchanged. */
+.homepage { --accent-color: #b33148; }
+.homepage .logo h1 { color: #fff; margin-bottom: 0; }
+.homepage nav { flex-wrap: wrap; justify-content: center; }
+.homepage a:not(.cta-button) { text-decoration: underline; text-underline-offset: .18em; }
+.homepage header a, .homepage footer a { color: #fff; }
+.homepage a:focus-visible, .homepage summary:focus-visible { outline: 3px solid #155e75; outline-offset: 5px; }
+.homepage header a:focus-visible { outline-color: #fff; }
+.homepage .skip-link { position: absolute; top: -100px; left: 1rem; z-index: 10; padding: .8rem; background: #fff; color: #343a40; }
+.homepage .skip-link:focus { top: 1rem; }
+.homepage .hero { background: linear-gradient(145deg, #eeebff, #f8f9fa 65%, #e8f4f6); padding: 5rem 0 4rem; }
+.homepage .hero h1 { font-family: 'Space Grotesk', 'Inter', sans-serif; font-size: clamp(2.2rem, 6vw, 4rem); max-width: 1000px; margin: 0 auto 1.5rem; }
+.homepage .hero .eyebrow { font-size: .9rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #483d8b; margin-bottom: 1rem; }
+.homepage .hero .hero-note { font-size: 1rem; margin-top: 1.5rem; margin-bottom: 0; }
+.homepage .action-row { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; align-items: center; }
+.homepage .secondary-button { background: #483d8b; }
+.homepage .cta-button:hover { background: #34305f; text-decoration: none; }
+.homepage .feature-section, .homepage .coming-soon-section, .homepage .promise-section { padding: 3.5rem 0; }
+.homepage section h2 { margin-top: 0; }
+.homepage main ul, .homepage main ol { padding-left: 1.5rem; margin-bottom: 1.5rem; }
+.homepage main li { margin-bottom: .65rem; }
+.homepage .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1.5rem; margin-top: 2rem; }
+.homepage .feature-tile { padding: 1.5rem; border: 1px solid #ded9f0; border-radius: 10px; background: #fff; }
+.homepage .feature-tile p:last-child { margin-bottom: 0; }
+.homepage .demo-panel { padding: clamp(1.25rem, 4vw, 3rem); background: #26213f; color: #fff; border-radius: 16px; }
+.homepage .demo-panel h2, .homepage .demo-panel h3, .homepage .demo-panel a:not(.cta-button) { color: #fff; }
+.homepage .demo-panel .demo-label { font-weight: 700; color: #d9d1ff; letter-spacing: .06em; text-transform: uppercase; }
+.homepage .demo-panel .cta-button { margin: .5rem 0 1rem; }
+.homepage .demo-panel details { margin-top: 1rem; }
+.homepage .demo-panel summary { cursor: pointer; font-weight: 600; margin-bottom: .75rem; }
+.homepage .notice-panel { border-left: 4px solid #6a5acd; background: #eeebfa; padding: 1.5rem; margin-top: 2rem; }
+.homepage .roadmap { background: #eeebfa; }
+.homepage .status-label { display: inline-block; font-size: .85rem; font-weight: 700; padding: .2rem .65rem; border-radius: 999px; color: #483d8b; background: #eeebfa; margin-bottom: .8rem; }
+.homepage .offer-banner { padding: 1.5rem; background: #fff; border: 2px solid #6a5acd; border-radius: 10px; margin-bottom: 2rem; }
+.homepage .renewal-note { margin-top: 1.5rem; }
+.homepage .team-grid, .homepage .mms-features, .homepage .pricing-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.homepage .feature-details { margin: 1.5rem 0; }
+.homepage blockquote { border-left: 3px solid #6a5acd; padding-left: 1.25rem; }
+.homepage .signature { font-weight: 600; }
+.homepage .original-price { color: #666; }
+.homepage .collaboration-demo { max-width: 850px; margin-left: auto; margin-right: auto; text-align: left; }
+@media (max-width: 768px) {
+    .homepage .hero { padding: 3rem 0; }
+    .homepage nav { flex-direction: row; gap: .7rem 1rem; }
+    .homepage .action-row { flex-direction: column; align-items: stretch; }
+    .homepage .action-row .cta-button { width: 100%; text-align: center; }
+    .homepage .feature-section, .homepage .coming-soon-section, .homepage .promise-section { padding: 2.5rem 0; }
+    .homepage .mms-features { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .homepage *, .homepage *::before, .homepage *::after { transition: none !important; }
+    .homepage .agent-card:hover, .homepage .pricing-card:hover, .homepage .provider-card:hover { transform: none; }
+}
